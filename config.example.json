@@ -1,0 +1,11 @@
+{
+  "workspace_root": "workspace",
+  "projects": {"demo": "demo"},
+  "agents": {
+    "codex": {"argv": ["codex", "exec", "--sandbox", "read-only", "-"], "input": "stdin"},
+    "anti": {"argv": ["agy", "--mode", "plan", "--sandbox", "--output-format", "json", "--print={prompt}"], "input": "argument"}
+  },
+  "timeout_seconds": 180,
+  "max_parallel_jobs": 1,
+  "max_prompt_chars": 4000
+}

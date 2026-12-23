@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+config.json
+workspace/
+state/
+*.sqlite*
+*.db*
+*.log
+*.bak-*
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
